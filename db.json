@@ -1,0 +1,130 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Karthik",
+      "email": "karthikeyanimec@gmail.com",
+      "phone": "+91 9629126287",
+      "department": "Production",
+      "position": "Machine Operator",
+      "machine": "Carding Machine"
+    },
+    {
+      "id": "2",
+      "name": "Arun",
+      "email": "sarah.johnson@jayjaymills.com",
+      "phone": "+911234567891",
+      "department": "Quality Control",
+      "position": "Quality Inspector",
+      "machine": "Drawframe"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Machine Maintenance",
+      "description": "Regular maintenance of Carding Machine",
+      "assignedTo": "1",
+      "dueDate": "2024-08-01T00:00:00.000Z",
+      "priority": "high",
+      "status": "Completed",
+      "machineId": "1",
+      "createdAt": "2024-07-25T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Quality Check",
+      "description": "Quality inspection of finished products",
+      "assignedTo": "2",
+      "dueDate": "2024-08-02T00:00:00.000Z",
+      "priority": "medium",
+      "status": "In Progress",
+      "machineId": "2",
+      "createdAt": "2024-07-24T14:30:00.000Z"
+    },
+    {
+      "id": "1758362134513",
+      "title": "Fghj",
+      "description": "Ghjj",
+      "assignedTo": "1",
+      "dueDate": "2025-09-20T09:55:18.152Z",
+      "priority": "medium",
+      "status": "Completed",
+      "machineId": "1",
+      "createdAt": "2025-09-20T09:55:34.513Z"
+    },
+    {
+      "id": "1758362586486",
+      "title": "Karthi",
+      "description": "Deepan",
+      "assignedTo": "1",
+      "dueDate": "2025-09-20T10:02:19.880Z",
+      "priority": "high",
+      "status": "Completed",
+      "machineId": "2",
+      "createdAt": "2025-09-20T10:03:06.486Z"
+    },
+    {
+      "id": "1758365285901",
+      "title": "Web pages",
+      "description": "Used to web pages ",
+      "assignedTo": "1",
+      "dueDate": "2025-09-21T10:47:00.000Z",
+      "priority": "high",
+      "status": "Assigned",
+      "machineId": "1",
+      "createdAt": "2025-09-20T10:48:05.901Z"
+    }
+  ],
+  "machines": [
+    {
+      "id": "1",
+      "name": "Carding Machine",
+      "status": "Operational",
+      "efficiency": "85%",
+      "uptime": "95%",
+      "issues": 2
+    },
+    {
+      "id": "2",
+      "name": "Drawframe",
+      "status": "Maintenance",
+      "efficiency": "78%",
+      "uptime": "88%",
+      "issues": 1
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "title": "New Task Assigned",
+      "message": "You have been assigned a new maintenance task",
+      "type": "task",
+      "read": false,
+      "timestamp": "2024-07-25T10:05:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Machine Alert",
+      "message": "Drawframe requires attention",
+      "type": "alert",
+      "read": true,
+      "timestamp": "2024-07-24T15:30:00.000Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "1",
+      "period": "week",
+      "employeeId": "1",
+      "completedTasks": 5,
+      "ongoingTasks": 2,
+      "dueTasks": 1,
+      "productivity": 85,
+      "completionRate": 75,
+      "avgCompletionTime": 2.5,
+      "onTimeCompletion": 80,
+      "qualityRating": 4.5
+    }
+  ]
+}

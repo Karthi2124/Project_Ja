@@ -1,0 +1,22 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Karthik",
+      "email": "karthikeyanimec@gmail.com",
+      "phone": "+91 9629126287",
+      "department": "Production",
+      "position": "Machine Operator",
+      "machine": "Carding Machine"
+    },
+    {
+      "id": "2",
+      "name": "Arun",
+      "email": "sarah.johnson@jayjaymills.com",
+      "phone": "+911234567891",
+      "department": "Quality Control",
+      "position": "Quality Inspector",
+      "machine": "Drawframe"
+    }
+  ]
+}
